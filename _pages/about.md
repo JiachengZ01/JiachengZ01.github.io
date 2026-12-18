@@ -45,7 +45,7 @@ In an era where AI systems are increasingly embedded in high-stakes, real-world 
 
 <!-- SafePyramid -->
 <div class='paper-box'><div class='paper-box-image'><div>
-<div class="badge">Preprint</div>
+<div class="badge">ICLR 2027</div>
 <img src='/_pages/figures/safepyramid.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 SafePyramid: A Hierarchical Benchmark for In-context Policy Guardrailing<br>
