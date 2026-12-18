@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi there, I am Jiacheng (James) Zhang. I am currently a visiting student at the [Tsinghua Safe and Trustworthy AI Research (T-STAR)](https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/T_STAR_Lab.htm) Lab at Tsinghua University, hosted by [Dr. Yinpeng Dong](https://dongyp13.github.io/), and a Ph.D. candidate at [Trustworthy Machine Learning and Reasoning (TMLR)](https://github.com/tmlr-group) group in the Faculty of Engineering and Information Technology, the University of Melbourne, under the supervision of [Dr. Feng Liu](https://fengliu90.github.io/) and [Prof. Ben Rubinstein](https://www.bipr.net/). I was a research intern in the [TikTok](https://www.linkedin.com/company/tiktok/posts/?feedView=all) Trust & Safety (TnS) Search Team, mentored by [Dr. Haoyu He](https://www.linkedin.com/in/haoyu-he-527526161/?originalSubdomain=au) and [Dr. Sen Zhang](https://www.linkedin.com/in/sen-zhang-b46945151/), and  Previously, I was an associate member of [Sea AI Lab (SAIL)](https://sail.sea.com/), mentored by [Dr. Tianyu Pang](https://p2333.github.io/) and [Dr. Chao Du](https://duchao0726.github.io/). I received my Honours degree with a University Medal (**Top 1** in my major) from the University of Sydney, where I was fortunate to learn from [A/Prof. Tongliang Liu](https://tongliang-liu.github.io/). Prior to that, I earned my Bachelor's degree from the University of Melbourne.
+Hi there, I am Jiacheng (James) Zhang. I am currently a [Qingzhi AI Safety Hub Seed Intern](https://mp.weixin.qq.com/s/g_vUWehFrzfqJ7C_EqxdAA) at the [Tsinghua Safe and Trustworthy AI Research (T-STAR)](https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/T_STAR_Lab.htm) Lab at Tsinghua University, hosted by [Dr. Yinpeng Dong](https://dongyp13.github.io/), and a Ph.D. candidate at [Trustworthy Machine Learning and Reasoning (TMLR)](https://github.com/tmlr-group) group in the Faculty of Engineering and Information Technology, the University of Melbourne, under the supervision of [Dr. Feng Liu](https://fengliu90.github.io/) and [Prof. Ben Rubinstein](https://www.bipr.net/). I was a research intern in the [TikTok](https://www.linkedin.com/company/tiktok/posts/?feedView=all) Trust & Safety (TnS) Search Team, mentored by [Dr. Haoyu He](https://www.linkedin.com/in/haoyu-he-527526161/?originalSubdomain=au) and [Dr. Sen Zhang](https://www.linkedin.com/in/sen-zhang-b46945151/), and  Previously, I was an associate member of [Sea AI Lab (SAIL)](https://sail.sea.com/), mentored by [Dr. Tianyu Pang](https://p2333.github.io/) and [Dr. Chao Du](https://duchao0726.github.io/). I received my Honours degree with a University Medal (**Top 1** in my major) from the University of Sydney, where I was fortunate to learn from [A/Prof. Tongliang Liu](https://tongliang-liu.github.io/). Prior to that, I earned my Bachelor's degree from the University of Melbourne.
 
 I am passionate about advancing the field of **trustworthy machine learning**, with a long-term vision of enabling **safe, reliable, and ethically aligned AI systems** that can be responsibly deployed in real-world environments. My current research interests span three complementary directions, including but not limited to: 
 (1) **AI Safety Evaluation**: Developing rigorous benchmarks, red-teaming methods, and statistically reliable evaluation frameworks to assess the safety of language models and AI agents; (2) **AI Reliability**: Improving factual consistency, multimodal grounding, and dependable behavior of AI systems under uncertainty; (3) **Adversarial Robustness**: Advancing robust learning and inference to defend AI systems against adversarial attacks and distribution shifts.
@@ -36,11 +36,11 @@ In an era where AI systems are increasingly embedded in high-stakes, real-world 
 - *2019.03 - 2022.03*, the University of Melbourne (Unimelb), B.Sc. in Data Science.
 
 # 💻 Research Experience
-- *2026.10 – Present*, visiting student @[T-STAR Lab](https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/T_STAR_Lab.htm), Tsinghua University, hosted by [Dr. Yinpeng Dong](https://dongyp13.github.io/).
+- *2026.10 – Present*, research intern @[T-STAR Lab](https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/T_STAR_Lab.htm), Tsinghua University, hosted by [Dr. Yinpeng Dong](https://dongyp13.github.io/).
 - *2026.02 - 2026.08*, research intern @[TikTok](https://www.linkedin.com/company/tiktok/posts/?feedView=all) - Trust & Safety (TnS) Search Team, mentored by [Dr. Haoyu He](https://www.linkedin.com/in/haoyu-he-527526161/?originalSubdomain=au) and [Dr. Sen Zhang](https://www.linkedin.com/in/sen-zhang-b46945151/).
 - *2025.07 - 2026.01*, research intern @[Sea AI Lab - Trustworthy AI](https://sail.sea.com/research/3), mentored by [Dr. Tianyu Pang](https://p2333.github.io/) and [Dr. Chao Du](https://duchao0726.github.io/).
 
-# 📝 Selected Working Papers
+# 📝 Selected Publications 
 \* Co-first author, ✉️ Corresponding author.
 
 <!-- SafePyramid -->
@@ -50,29 +50,13 @@ In an era where AI systems are increasingly embedded in high-stakes, real-world 
 <div class='paper-box-text' markdown="1">
 SafePyramid: A Hierarchical Benchmark for In-context Policy Guardrailing<br>
 **Jiacheng Zhang**, Haoyu He✉️, Sen Zhang✉️, Shen Wang, Xiaolei Xu, Yuhao Sun, Meng Shen, Feng Liu.<br>
-In *ArXiv*, 2026.
+In *International Conference on Learning Representations* (**ICLR 2027**).
 [[website]](https://bytedance.github.io/safepyramid/)
 [[paper]](https://arxiv.org/pdf/2606.29887)
 [[huggingface]](https://huggingface.co/datasets/ByteDance/SafePyramid)
 [[code]](https://github.com/bytedance/safepyramid)
 </div>
 </div>
-
-<!-- SAVAA -->
-<div class='paper-box'><div class='paper-box-image'><div>
-<div class="badge">Preprint</div>
-<img src='/_pages/figures/savaa.jpg' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-SAVAA: Mitigating Hallucinations in LVLMs via Step-wise Adaptive Visual Attention Amplification<br>
-**Jiacheng Zhang**, Feng Liu, Chao Du, Tianyu Pang✉️.<br>
-In *ArXiv*, 2026.
-[[paper]](https://arxiv.org/pdf/2602.13600)
-[[code]](https://github.com/JiachengZ01/SAVVA)
-</div>
-</div>
-
-# 📝 Selected Publications 
-\* Co-first author, ✉️ Corresponding author.
 
 <!-- USAD -->
 <div class='paper-box'><div class='paper-box-image'><div>
@@ -155,10 +139,12 @@ In *International Conference on Machine Learning* (**ICML 2024**).
 - *2021.02*, Mathematics and Statistics Vacation Research Scholarship of Unimelb.
 
 # ✍️ Academic Services
-- Conference Reviewer for ICLR 2024/2025/2026, ICML 2024/2025/2026, NeurIPS 2024/2025/2026, CVPR 2026, etc.
+- Conference Reviewer for ICLR 2024/2025/2026/2027, ICML 2024/2025/2026, NeurIPS 2024/2025/2026, CVPR 2026, etc.
 - Journal Reviewer for IEEE TPAMI, IEEE TIFS, TMLR, Machine Learning, NEUNET, etc.
 
 # 💬 Invited Talks
+- *2026.10*, Invited Talk on *"Beyond Fixed Safety Taxonomies: Towards In-context Policy Guardrailing"* @[T-STAR Lab](https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/T_STAR_Lab.htm), Beijing. 
+[[slides]](/_pages/data/slides_2026_10_29.pdf)
 - *2025.12*, Invited Talk on *"How to Improve Model Robustness? A Distributional-Discrepancy Perspective"* @[Unimelb NLP Group Seminar](https://cis.unimelb.edu.au/research/artificial-intelligence/research/Natural-Language-Processing#news-and-events), Melbourne. 
 [[slides]](/_pages/data/slides_2025_12_2.pdf)
 - *2025.11*, Invited Talk on *"How to Improve Model Robustness? A Distributional-Discrepancy Perspective"* @[TMLR Seminar](https://trustworthy-ml.wixsite.com/seminar25nov), Melbourne. 
